@@ -3,7 +3,7 @@
 A production-grade, data-driven machine learning application that predicts customer attrition (churn) risk in real-time. Built using Python, Scikit-Learn, and Streamlit, this project demonstrates a complete lifecycle pipeline: from raw data ingestion and exploratory data cleaning to predictive model optimization and cloud deployment.
 
 ## 🔗 Live Application Link
-👉 **[View the Live Analytics Dashboard Here]([YOUR_STREAMLIT_CLOUD_LINK_HERE](https://customer-churn-analytics-zgyfssdlfreziujv5straf.streamlit.app/))**
+👉 **[View the Live Analytics Dashboard Here]([https://customer-churn-analytics-zgyfssdlfreziujv5straf.streamlit.app/])**
 
 ---
 
